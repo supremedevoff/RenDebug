@@ -20,6 +20,5 @@ int main()
     // Not required when running through a terminal or debugger.
     getchar();
 
-    // Indicates successful program execution.
-    return 0;
+    return 0; // Indicates successful program execution.
 }
